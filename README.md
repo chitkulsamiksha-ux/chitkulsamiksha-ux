@@ -1,16 +1,54 @@
-## Hi there 👋
+Hi, I'm Samiksha Chitkul! 👋
 
-<!--
-**chitkulsamiksha-ux/chitkulsamiksha-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year B.Tech Computer Science Engineering Student.
 
-Here are some ideas to get you started:
+I'm passionate about technology and enjoy exploring different areas of computer science. I'm currently building my programming skills and starting my journey in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in Python Software Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Analytics and Visualization.
+- 🚀 Working towards building practical software projects.
+- 🤝 Open to learning and collaborating on interesting projects.
+
+💻 Technical Skills
+
+Programming Languages
+
+- Python
+- Java
+- C
+- SQL
+
+AI & Emerging Technologies
+
+- Machine Learning
+- Deep Learning
+- Generative AI
+
+Data Analytics
+
+- Power BI
+
+🎯 Current Goals
+
+- Strengthen my programming and problem-solving skills.
+- Learn software development using Python.
+- Build practical projects and improve my coding experience.
+- Develop a strong foundation for a career in the IT industry.
+
+🌟 Interests
+
+- Software Development
+- Artificial Intelligence
+- Machine Learning
+- Data Analytics
+- Exploring New Technologies
+
+🤝 Let's Connect!
+
+I'm always interested in learning, sharing ideas and collaborating with fellow developers.
+
+Thanks for visiting my profile! 😊
